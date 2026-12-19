@@ -1,0 +1,7 @@
+id,unit,jenis,catatan_kasir,catatan_buku
+T01,Sembako,penjualan,24 karung beras,24 karung beras
+T02,Sembako,penjualan,31 botol minyak,31 botol minyak
+T03,Apotek,penjualan,10 strip parasetamol,8 strip parasetamol
+T04,Simpan pinjam,angsuran,P03 diterima,P03 diterima
+T05,Gudang,keluar,210 kg cabai,200 kg cabai
+T06,Klinik,kunjungan,21 pasien,21 pasien
