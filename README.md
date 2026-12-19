@@ -7,6 +7,7 @@ yang diambil dari paket APK bersama (MalikiAgent / Studio Agen dan Maliki Konten
 - `templates/`  : 33 template agen (JSON + data contoh), dari MalikiAgent.
 - `kantor/`     : build kantor AI 3D (three.js + React), dari MalikiAgent. Lihat `kantor/SUMBER.md` dan `kantor/LICENSE`.
 - `konten-suara/`: `inang.js` (lapisan platform) dan `index.html`, dari Maliki Konten Suara 0.1.2.
+- `efek-suara/`: catatan referensi alat efek suara (earshot).
 - `lisensi/LISENSI.md`: Lisensi Nonkomersial Maliki Studio 1.0.
 
 ## Ketentuan (ringkas, lihat lisensi/LISENSI.md)
